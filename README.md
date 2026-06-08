@@ -97,3 +97,7 @@ git push origin --delete <имя ветки> # удаление ветки уд�
 git clone -b <branch_name> <url>
 ```
 
+**17) Объединение изменений последних N коммитов в один:**
+```
+git rebase -i HEAD~N
+```
